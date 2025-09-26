@@ -1,0 +1,13 @@
+torch==1.13.1
+torchvision==0.14.1
+dominate==2.4.0
+visdom==0.2.4
+scipy==1.7.3
+numpy
+pandas
+tqdm
+lmdb
+opencv-python
+pillow
+tensorboardx
+wandb
